@@ -15,6 +15,12 @@ A cyber risk self-assessment platform that turns answers into a risk register, a
 
 [Live site](https://safehouse-app.great-site.net) | [Repository](https://github.com/HalimaKhan9/SafeHouse)
 
+### Tickmark
+
+A user access review tool that compares HR and account lists, flags access that should not be there, and produces an audit report.
+
+[Repository](https://github.com/HalimaKhan9/Tickmark)
+
 ### Contact
 
 Experience and certifications are on my [LinkedIn](https://www.linkedin.com/in/halima-khan9). You can also reach me at [halimasheraz9@gmail.com](mailto:halimasheraz9@gmail.com).
